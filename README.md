@@ -16,14 +16,10 @@ Este projeto é uma implementação do desafio **Mario Kart.JS** da formação N
 
 ## 🎮 Personagens
 
-| Personagem   | ⚡ Velocidade | 🔄 Manobrabilidade | 💪 Poder |
-|--------------|:-----------:|:-----------------:|:-------:|
-| 🔴 Mario      | 4           | 3                 | 3       |
-| 🌸 Peach      | 3           | 4                 | 2       |
-| 🟢 Yoshi      | 2           | 4                 | 3       |
-| 🐢 Bowser     | 5           | 2                 | 5       |
-| 💚 Luigi      | 3           | 4                 | 4       |
-| 🦍 Donkey Kong| 2           | 2                 | 5       |
+| Mario | Peach | Yoshi | Bowser | Luigi | Donkey Kong |
+|:-----:|:-----:|:-----:|:------:|:-----:|:-----------:|
+| ![Mario](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/mario.gif) | ![Peach](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/peach.gif) | ![Yoshi](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/yoshi.gif) | ![Bowser](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/bowser.gif) | ![Luigi](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/luigi.gif) | ![DK](https://raw.githubusercontent.com/digitalinnovationone/formacao-nodejs/main/03-projeto-mario-kart/docs/dk.gif) |
+| ⚡4 🔄3 💪3 | ⚡3 🔄4 💪2 | ⚡2 🔄4 💪3 | ⚡5 🔄2 💪5 | ⚡3 🔄4 💪4 | ⚡2 🔄2 💪5 |
 
 ---
 
@@ -65,7 +61,7 @@ mario-kart-js/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/SEU_USUARIO/mario-kart-js.git
+git clone https://github.com/RickAmorim87/mario-kart-js.git
 cd mario-kart-js
 
 # Execute o jogo
@@ -84,25 +80,22 @@ const player2 = CHARACTERS.bowser;
 
 ---
 
-## ✨ Melhorias Implementadas (além do original)
+## ✨ Melhorias Implementadas
 
-- ✅ Código modularizado em múltiplos arquivos (`characters`, `gameEngine`, `utils`)
-- ✅ Cores e emojis no terminal para uma experiência mais imersiva
+- ✅ Código modularizado em múltiplos arquivos
+- ✅ Cores e emojis no terminal para experiência imersiva
 - ✅ Placar exibido após cada rodada
 - ✅ Proteção contra pontuação negativa (mínimo 0)
 - ✅ Efeito de suspense com `sleep()` entre as rodadas
-- ✅ Suporte a `--watch` no Node.js para reload automático
 
 ---
 
 ## 📚 Conceitos Utilizados
 
-- **Módulos CommonJS** (`require` / `module.exports`)
-- **Funções assíncronas** (`async/await`, `setTimeout`)
-- **Programação funcional** com funções puras e separação de responsabilidades
-- **Operador ternário** e **Math.max** para lógica de pontuação
-- **Template literals** para formatação de saída
-- **Códigos ANSI** para colorir o terminal
+- Módulos CommonJS (`require` / `module.exports`)
+- Funções assíncronas (`async/await`)
+- Programação funcional com separação de responsabilidades
+- Template literals e códigos ANSI para o terminal
 
 ---
 
@@ -116,4 +109,4 @@ const player2 = CHARACTERS.bowser;
 
 ## 📝 Licença
 
-Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a licença **MIT**.
